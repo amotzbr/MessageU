@@ -1,0 +1,20 @@
+# Build / binary outputs
+client/client
+*.o
+*.obj
+*.exe
+
+# Local server state
+server/defensive.db
+server/myport.info
+
+# Local client state
+client/my.info
+client/server.info
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
+*.pyc
